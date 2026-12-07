@@ -1,6 +1,9 @@
-# @ElalChico
+# s4møth
+s4moth-3 · Desarrollador autodidacta · Infraestructura, seguridad y software open source
 
-**Desarrollador autodidacta · Infraestructura, seguridad y software open source** — un experimentador.
+<br>
+
+_>_analiza, _>_evalua, _>_reformula, _>_actúa (siempre sin permiso)
 
 <div align="center">
 
@@ -148,10 +151,12 @@ Para seguir mi trabajo, visita mi perfil de GitHub. Para consultas específicas 
 ---
 
 <div align="center">
-  <sub>Construyendo ecosistemas digitales con soberanía técnica.</sub>
 
-  <br>
+---
 
-  [![GitHub followers](https://img.shields.io/github/followers/ElalChico?style=social)](https://github.com/ElalChico?tab=followers)
-  [![GitHub stars](https://img.shields.io/github/stars/ElalChico?style=social)](https://github.com/ElalChico?tab=repositories)
+<div align="right">
+  <b>s4møth 𐍈</b><br>
+  <sub>Desarrollador autodidacta · 7h4cke7 · s4moth-3</sub>
+</div>
+
 </div>
