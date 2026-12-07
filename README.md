@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Proyectos](https://img.shields.io/badge/Proyectos-destacados-FF6B35?style=for-the-badge&logo=github&logoColor=white)](#-proyectos-destacados)
+[![Proyectos](https://img.shields.io/badge/Proyectos-destacados-FF6B35?style=for-the-badge&logo=github&logoColor=white)](#proyectos-destacados)
 [![Repositorios](https://img.shields.io/badge/Repositorios-ver-0D1117?style=for-the-badge&logo=github&logoColor=FF6B35&labelColor=0D1117)](https://github.com/ElalChico?tab=repositories)
 [![Actividad](https://img.shields.io/badge/Actividad-reciente-0D1117?style=for-the-badge&logo=github&logoColor=FF6B35&labelColor=0D1117)](https://github.com/ElalChico?tab=overview)
 [![Contacto](https://img.shields.io/badge/Contacto-escribir-FF6B35?style=for-the-badge&logo=github&logoColor=white)](#-contacto)
