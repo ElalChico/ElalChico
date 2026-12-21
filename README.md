@@ -7,10 +7,10 @@ _>_analiza, _>_evalua, _>_reformula, _>_actúa (siempre sin permiso)
 
 <div align="center">
 
-[![Proyectos](https://img.shields.io/badge/Proyectos-destacados-FF6B35?style=for-the-badge&logo=github&logoColor=white)](#proyectos-destacados)
-[![Repositorios](https://img.shields.io/badge/Repositorios-ver-0D1117?style=for-the-badge&logo=github&logoColor=FF6B35&labelColor=0D1117)](https://github.com/ElalChico?tab=repositories)
-[![Actividad](https://img.shields.io/badge/Actividad-reciente-0D1117?style=for-the-badge&logo=github&logoColor=FF6B35&labelColor=0D1117)](https://github.com/ElalChico?tab=overview)
-[![Contacto](https://img.shields.io/badge/Contacto-escribir-FF6B35?style=for-the-badge&logo=github&logoColor=white)](#-contacto)
+[![Proyectos](https://img.shields.io/badge/Proyectos-destacados-E63946?style=for-the-badge&logo=github&logoColor=white)](#proyectos-destacados)
+[![Repositorios](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FElalChico&query=%24.public_repos&label=Repositorios&style=for-the-badge&logo=github&color=2EA44F&labelColor=0D1117&cacheSeconds=3600)](https://github.com/ElalChico?tab=repositories)
+[![Actividad](https://img.shields.io/github/last-commit/ElalChico/ElalChico?label=Actividad&style=for-the-badge&logo=github&color=2EA44F&labelColor=0D1117)](https://github.com/ElalChico?tab=overview)
+[![Contacto](https://img.shields.io/badge/Contacto-escribir-E63946?style=for-the-badge&logo=github&logoColor=white)](#-contacto)
 
 </div>
 
@@ -36,21 +36,19 @@ No concibo la tecnología como un conjunto de herramientas neutrales, sino como 
 
 | Proyecto | Descripción | Tecnologías | Ir |
 |----------|-------------|-------------|----|
-| [B-Chess Desktop](https://github.com/ElalChico/B-Chess-Desktop) | Ajedrez de escritorio para Windows: Stockfish con fuerza ajustable (~400–3190 Elo), juego online P2P, torneos, historial PGN con estadísticas e instalador nativo con auto-actualización. | JavaScript, Electron, Stockfish | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/B-Chess-Desktop) |
-| [B-Chess](https://github.com/ElalChico/B-Chess) | Ajedrez para Android, super liviano: partidas por Bluetooth entre dos móviles sin cuentas ni servidores, o contra Stockfish con fuerza ajustable. | Kotlin, Stockfish, Bluetooth | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/B-Chess) |
-| [Chess X](https://github.com/ElalChico/chess-x) | El hermano aún más liviano de B-Chess: solo ajedrez por Bluetooth SPP entre dos amigos. Juego local en Kotlin + Compose. | Kotlin, Jetpack Compose, Bluetooth SPP | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/chess-x) |
-| [GM-3000](https://github.com/ElalChico/GM-3000) | Plataforma de autoentrenamiento y análisis de ajedrez, sucesora de GM-2000: niveles ELO reales (Maia 2), red local LAN, análisis con IA en lenguaje natural y lectura por voz en la versión de escritorio. Demo web pública. | TypeScript, React, Electron, Tailwind CSS, Stockfish | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/GM-3000) |
-| [GM-2000](https://github.com/ElalChico/GM-2000) | Tablero web de entrenamiento y análisis: modos entrenamiento, libre y freestyle, piezas invisibles para memoria, cronómetros (bullet, blitz, rápidas) y gráficos de evaluación. | HTML, JavaScript | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/GM-2000) |
-| [Triple Chess](https://github.com/ElalChico/triplechess) | Ajedrez experimental 24×8: tres reyes por bando. Combina la estrategia del ajedrez con lógica combinatoria estilo Sudoku. Modos Jugador vs IA e IA vs IA (minimax con poda alfa-beta). | TypeScript, React, Tailwind CSS, Vite, Electron | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/triplechess) |
-| [ScreenCutRelay](https://github.com/ElalChico/ScreenCutRelay) | Transmisión en vivo de la pantalla de Android (ADB/scrcpy) o de una webcam como MJPEG sobre HTTP: panel de control, recorte de zona y compatibilidad con navegador, OBS y smart-TVs. | Python, Flask, scrcpy, ADB | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/ScreenCutRelay) |
-| [Silenz-Encriptacion](https://github.com/ElalChico/Silenz-Encriptacion) | Framework de cifrado AES-GCM de 256 bits en cascada (5 capas, IV único por capa) con PBKDF2 (100 000 iteraciones). 100% client-side con Web Crypto API: ni claves ni datos salen del equipo. | JavaScript, Web Crypto API, HTML | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/Silenz-Encriptacion) |
-| [Silenz](https://github.com/ElalChico/Silenz) | Interfaz web y documentación del framework Silenz. | HTML, CSS, JavaScript | [![abrir](https://img.shields.io/badge/abrir-FF6B35?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/Silenz) |
+| [B-Chess Desktop](https://github.com/ElalChico/B-Chess-Desktop) | Ajedrez de escritorio para Windows: Stockfish con fuerza ajustable (~400–3190 Elo), juego online P2P, torneos, historial PGN con estadísticas e instalador nativo con auto-actualización. | JavaScript, Electron, Stockfish | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/B-Chess-Desktop) |
+| [B-Chess](https://github.com/ElalChico/B-Chess) | Ajedrez para Android, super liviano: partidas por Bluetooth entre dos móviles sin cuentas ni servidores, o contra Stockfish con fuerza ajustable. | Kotlin, Stockfish, Bluetooth | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/B-Chess) |
+| [Chess X](https://github.com/ElalChico/chess-x) | El hermano aún más liviano de B-Chess: solo ajedrez por Bluetooth SPP entre dos amigos. Juego local en Kotlin + Compose. | Kotlin, Jetpack Compose, Bluetooth SPP | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/chess-x) |
+| [GM-3000](https://github.com/ElalChico/GM-3000) | Plataforma de autoentrenamiento y análisis de ajedrez, sucesora de GM-2000: niveles ELO reales (Maia 2), red local LAN, análisis con IA en lenguaje natural y lectura por voz en la versión de escritorio. Demo web pública. | TypeScript, React, Electron, Tailwind CSS, Stockfish | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/GM-3000) |
+| [GM-2000](https://github.com/ElalChico/GM-2000) | Tablero web de entrenamiento y análisis: modos entrenamiento, libre y freestyle, piezas invisibles para memoria, cronómetros (bullet, blitz, rápidas) y gráficos de evaluación. | HTML, JavaScript | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/GM-2000) |
+| [Triple Chess](https://github.com/ElalChico/triplechess) | Ajedrez experimental 24×8: tres reyes por bando. Combina la estrategia del ajedrez con lógica combinatoria estilo Sudoku. Modos Jugador vs IA e IA vs IA (minimax con poda alfa-beta). | TypeScript, React, Tailwind CSS, Vite, Electron | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/triplechess) |
+| [ScreenCutRelay](https://github.com/ElalChico/ScreenCutRelay) | Transmisión en vivo de la pantalla de Android (ADB/scrcpy) o de una webcam como MJPEG sobre HTTP: panel de control, recorte de zona y compatibilidad con navegador, OBS y smart-TVs. | Python, Flask, scrcpy, ADB | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/ScreenCutRelay) |
+| [Silenz-Encriptacion](https://github.com/ElalChico/Silenz-Encriptacion) | Framework de cifrado AES-GCM de 256 bits en cascada (5 capas, IV único por capa) con PBKDF2 (100 000 iteraciones). 100% client-side con Web Crypto API: ni claves ni datos salen del equipo. | JavaScript, Web Crypto API, HTML | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/Silenz-Encriptacion) |
+| [Silenz](https://github.com/ElalChico/Silenz) | Interfaz web y documentación del framework Silenz. | HTML, CSS, JavaScript | [![abrir](https://img.shields.io/badge/abrir-E63946?style=flat-square&logo=github&logoColor=white)](https://github.com/ElalChico/Silenz) |
 
 ---
 
-## Proyectos en fase experimental
 
-- **[CuadernoRapido](https://github.com/ElalChico/CuadernoRapido)** – En preparación: utilidad de notas rápidas y gestión de texto.
 
 ---
 
@@ -70,7 +68,7 @@ No concibo la tecnología como un conjunto de herramientas neutrales, sino como 
 <tr>
 <td align="center" width="50%">
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ElalChico&theme=dark&hide_border=true&border_radius=10&background=0D1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35&sideLabels=FF6B35&sideNums=FFFFFF&dates=FFFFFF)
+![GitHub Streak](https://streak-stats.demolab.com/?user=ElalChico&theme=dark&hide_border=true&border_radius=10&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=E63946&sideNums=FFFFFF&dates=FFFFFF)
 
 </td>
 <td align="center" width="50%">
@@ -99,7 +97,7 @@ No concibo la tecnología como un conjunto de herramientas neutrales, sino como 
 </td>
 <td align="center" width="50%">
 
-![Calendario de Contribuciones](https://ghchart.rshah.org/FF6B35/ElalChico)
+![Calendario de Contribuciones](https://ghchart.rshah.org/E63946/ElalChico)
 
 </td>
 </tr>
@@ -110,14 +108,14 @@ No concibo la tecnología como un conjunto de herramientas neutrales, sino como 
 <div align="center">
 
 <a href="https://github.com/ElalChico?tab=overview">
-  <img src="https://activity-graph.vercel.app/graph?username=ElalChico&theme=react-dark&hide_border=true&border_radius=10&area=true&bg_color=0D1117&line=FF6B35&point=FFFFFF&area_color=FF6B35&color=FFFFFF" alt="Activity Graph">
+  <img src="https://activity-graph.vercel.app/graph?username=ElalChico&theme=react-dark&hide_border=true&border_radius=10&area=true&bg_color=0D1117&line=E63946&point=FFFFFF&area_color=E63946&color=FFFFFF" alt="Activity Graph">
 </a>
 
 </div>
 
 <div align="center">
 
-![Contador de Visitas](https://komarev.com/ghpvc/?username=ElalChico&label=Visitas%20al%20perfil&color=FF6B35&style=flat-square)
+![Contador de Visitas](https://komarev.com/ghpvc/?username=ElalChico&label=Visitas%20al%20perfil&color=E63946&style=flat-square)
 
 </div>
 
